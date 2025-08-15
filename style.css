@@ -1,0 +1,40 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+#upload-container {
+    margin-bottom: 1rem;
+}
+
+#image-container img {
+    max-width: 100%;
+    margin-top: 1rem;
+}
+
+.word {
+    cursor: pointer;
+    padding: 2px;
+    margin: 2px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.word.selected {
+    background-color: #a0e0a0;
+}
+
+main {
+    padding: 1rem;
+    text-align: center;
+}

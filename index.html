@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Scanner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Document Scanner</h1>
+    </header>
+    <main>
+        <div id="upload-container">
+            <input type="file" id="file-input" accept="image/*">
+        </div>
+        <div id="image-container"></div>
+        <button id="recognize-button">Recognize</button>
+        <div id="text-container"></div>
+        <button id="generate-excel-button">Generate Excel</button>
+    </main>
+    <script src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js'></script>
+    <script src="https://unpkg.com/write-excel-file@2.x/bundle/write-excel-file.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
